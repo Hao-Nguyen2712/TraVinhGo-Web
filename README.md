@@ -1,2 +1,7 @@
-# TraVinhMaps.Web
-This is the administrative interface (Admin Panel) of the TraVinhMaps system. It enables admins and staff to manage users, tourist destinations, OCOP products, posts, comments, reports, and various content by interacting with the backend APIs.
+# TraVinhGo
+TraVinhGo Admin Web is the administration panel for managing the tourism system of Tra Vinh.  
+It allows administrators to manage data such as tourist spots, OCOP products, and user activities.
+
+## 🛠 Tech Stack
+- **ASP.NET Core Razor Pages** (.NET 8)
+- **REST API from Backend**
